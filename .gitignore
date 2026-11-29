@@ -1,0 +1,12 @@
+# Raw dataset – never push
+data/*
+!data/.gitkeep
+
+# Python / Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Large model files
+*.pt
+*.pth
+*.zip
