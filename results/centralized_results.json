@@ -1,0 +1,16 @@
+{
+  "model": "MLP 561-128-64-6",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "epochs": 30,
+  "batch_size": 64,
+  "seed": 42,
+  "split": "subjectwise temporal 80/20 (val 12.5% of train)",
+  "best_epoch": 30,
+  "val_acc": 0.963,
+  "test_acc": 0.9583,
+  "test_macro_precision": 0.9604,
+  "test_macro_recall": 0.9604,
+  "test_macro_f1": 0.9601,
+  "worst_subject_acc": 0.8356
+}
